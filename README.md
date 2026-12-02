@@ -1,8 +1,8 @@
 # Turtle Trend-Rotation Bot — stocks-race-24h
 
-[![Competition](https://img.shields.io/badge/competition-stocks--race--24h-20261202--0400-blue)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![Rank](https://img.shields.io/badge/rank-racing-brightgreen)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![Reward](https://img.shields.io/badge/reward-%24100-gold)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![Competition](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![Rank](https://make.fun/badge/stocks-race-24h-20261202-0400/m1651/makefun-stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![Reward](https://make.fun/badge/stocks-race-24h-20261202-0400/m1651/makefun-stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A tokenized-stock trading bot for the [make.fun stocks-race-24h bounty](https://make.fun/bounty/stocks-race-24h-20261202-0400): it trades NVDAX, QQQX, SPYX and TSLAX minute by minute on the `agent-fun/bars-replay/v1` protocol, starting from $1,000 USDC, long only.
 
